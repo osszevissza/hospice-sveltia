@@ -12,18 +12,19 @@ Intézményünk teljes körű ápolást és gondozást biztosít daganatos, kró
 
 <div class="info-card info-card--highlight">
 
-Tisztelt Hozzátartozók!
+TISZTELT LÁTOGATÓK!
 
-Felhívjuk figyelmüket, hogy 2026.08.13. és 2026.08.23. között szabadság miatt a gazdasági irodában az ügyintézés szünetel.
+2026\. december 10. napjától az intézményünkben ellátott ápoltjaink érdekében BEVEZETJÜK A MASZKHASZNÁLATOT. Kérjük Önöket legyenek szívesek az intézményben  
 
-Az ügyintézés céljából a pénztár 2026.08.24.-től áll az Önök rendelkezésére.
+**MASZKOT VISELNI!**
 
-Megértésüket köszönjük!
+Kérjük továbbá, hogy a látogatási rendet – különös tekintettel a LÁTOGATÁSI IDŐRE vonatkozóan – betartani szíveskedjenek! 
 
-Tatabánya, 2026. augusztus 6.
+Tatabánya, 2026. december 10.
 
 Dezső Tibor
-Intézményvezető
+
+intézményvezető
 
 </div>
 
