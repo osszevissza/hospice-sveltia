@@ -26,6 +26,30 @@ Dezső Tibor
 
 intézményvezető
 
+\-
+
+Infekciókontroll határozat 
+
+A Hospice Szeretetszolgálat Alapítvány Nefelejcs Ápolási Intézetének (2800 Tatabánya, Puskin u. 7/b; adószám: 18602274-1-11) infekciókontroll csoportja – hivatkozással az ONI (korábban NNGYK) 50. heti járványügyi adataira, a felső légúti fertőzéses megbetegedések megelőzésére ápoltjaink védelme érdekében a mai naptól további intézkedésig a látogatási időt 30 percben korlátozzuk. A Látogatási Rend további pontjai változatlanok, melyek betartására fokozottan fel kell hívni a dolgozók és látogatók figyelmét, különös tekintettel arra, hogy a karácsonyi-újévi ünnepi időszakban megnövekedett látogatókkal kell számolni. Amennyiben szükséges, az intézmény infekciókontroll csoportja további korlátozásokat vezet be.
+
+Tatabánya, 2026. december 24. 
+
+Dezső Tibor
+
+Intézményvezető
+
+Dr. Csák Ferenc
+
+Háziorvos
+
+Marczin Szilvia
+
+Főnővér
+
+Boros Endre Nándor
+
+Járványügyi ellenőr
+
 </div>
 
 <div class="double-divider"></div>
